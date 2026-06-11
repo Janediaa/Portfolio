@@ -13,7 +13,7 @@ const config: Config = {
         accent: "#3b82f6",
         "accent-hover": "#2563eb",
       },
-      typography: (theme) => ({
+      typography: (theme: any) => ({
         DEFAULT: {
           css: {
             color: theme("colors.slate.700"),
